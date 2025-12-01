@@ -33,11 +33,6 @@ const navigation = {
       external: true,
     },
     { name: "GitHub", href: "https://github.com/codelabsab", external: true },
-    {
-      name: "Status",
-      href: "https://status.finflow.se/status/production",
-      external: true,
-    },
   ],
   legal: [
     {

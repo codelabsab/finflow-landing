@@ -85,7 +85,7 @@ export default function NewsPage() {
               <div className="mt-4 flex items-center gap-2">
                 {post.author.avatar && (
                   <img
-                    src={post.author.avatar}
+                    src={encodeURI(post.author.avatar)}
                     alt={`Bild på ${post.author.name}`}
                     className="h-6 w-6 rounded-full"
                   />
